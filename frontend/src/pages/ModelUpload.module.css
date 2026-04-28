@@ -1,0 +1,42 @@
+.page { display:flex; flex-direction:column; gap:24px; animation:fadeUp 0.4s ease; }
+@keyframes fadeUp { from{opacity:0;transform:translateY(14px)} to{opacity:1;transform:translateY(0)} }
+.header { margin-bottom: 4px; }
+.title { font-size:28px; font-weight:800; letter-spacing:-0.02em; background:linear-gradient(135deg,var(--text),var(--accent)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+.sub { font-size:12px; color:var(--text3); font-family:var(--font-mono); margin-top:6px; }
+
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+@media (max-width:960px) { .grid { grid-template-columns:1fr; } }
+.col { display:flex; flex-direction:column; gap:20px; }
+
+.dropzone {
+  border: 2px dashed var(--border); border-radius:14px;
+  padding: 40px 24px; text-align:center; cursor:pointer;
+  transition:all 0.25s; background:rgba(78,127,255,0.02);
+  display:flex; flex-direction:column; align-items:center;
+}
+.dropzone:hover, .dragOver { border-color:var(--accent); background:rgba(78,127,255,0.05); }
+.hasFile { border-color:#22c55e; background:rgba(34,197,94,0.04); border-style:solid; }
+.dropIcon { color:var(--text3); margin-bottom:12px; }
+.dropIconDone { color:#4ade80; margin-bottom:12px; }
+.dropTitle { font-size:15px; font-weight:700; margin-bottom:6px; }
+.dropSub { font-size:11px; color:var(--text2); font-family:var(--font-mono); }
+.fileName { font-size:14px; font-weight:700; color:var(--text); margin-bottom:4px; }
+.fileSize { font-size:11px; color:var(--text2); font-family:var(--font-mono); }
+.changeHint { font-size:10px; color:var(--text3); margin-top:8px; }
+
+.uploadProgress { margin-top:16px; }
+.error { display:flex; align-items:center; gap:8px; font-size:12px; color:#f87171; margin-top:12px; background:rgba(239,68,68,0.08); border:1px solid rgba(239,68,68,0.2); border-radius:8px; padding:10px 14px; }
+
+.policyRow { display:flex; align-items:center; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--border2); }
+.policyRow:last-child { border-bottom:none; }
+.policyTier { font-size:12px; font-weight:600; font-family:var(--font-mono); }
+
+.formGroup { margin-bottom:16px; }
+.label { font-size:10px; font-weight:700; letter-spacing:0.1em; color:var(--text3); text-transform:uppercase; display:block; margin-bottom:7px; }
+.select {
+  background:var(--surface2); border:1px solid var(--border); color:var(--text);
+  padding:9px 12px; border-radius:9px; font-size:13px;
+  font-family:var(--font-display); cursor:pointer; outline:none; width:100%;
+  transition:border-color 0.2s; appearance:none;
+}
+.select:hover, .select:focus { border-color:var(--accent); }

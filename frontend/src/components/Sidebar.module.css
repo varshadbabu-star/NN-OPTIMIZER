@@ -1,0 +1,65 @@
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: rgba(8,13,26,0.92);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  padding: 28px 0 20px;
+  position: fixed;
+  top: 0; left: 0; bottom: 0;
+  z-index: 100;
+  backdrop-filter: blur(20px);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 22px 28px;
+  border-bottom: 1px solid var(--border2);
+}
+.logoIcon {
+  width: 36px; height: 36px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  color: white; flex-shrink: 0;
+}
+.logoTitle { font-size: 14px; font-weight: 800; color: var(--text); }
+.logoSub { font-size: 10px; color: var(--text3); font-family: var(--font-mono); margin-top: 2px; }
+.navSection { padding: 20px 12px 0; flex: 1; }
+.navLabel { font-size: 9px; font-weight: 700; letter-spacing: 0.15em; color: var(--text3); padding: 0 10px 10px; text-transform: uppercase; }
+.navItem {
+  display: flex; align-items: center; gap: 11px;
+  width: 100%; padding: 10px 12px;
+  border-radius: 10px; border: none; background: transparent;
+  cursor: pointer; color: var(--text2);
+  font-size: 13.5px; font-weight: 600; font-family: var(--font-display);
+  transition: all 0.18s; margin-bottom: 2px;
+  position: relative; text-align: left;
+}
+.navItem:hover { background: rgba(78,127,255,0.08); color: var(--text); }
+.navItem.active { background: rgba(78,127,255,0.12); color: var(--accent); }
+.navItem.active::before {
+  content: ''; position: absolute; left: 0; top: 50%;
+  transform: translateY(-50%);
+  width: 3px; height: 55%; background: var(--accent); border-radius: 0 3px 3px 0;
+}
+.footer {
+  padding: 16px 20px 0;
+  border-top: 1px solid var(--border2);
+  margin-top: 16px;
+}
+.statusRow {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 11px; color: var(--text2); font-family: var(--font-mono);
+}
+.dot { animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+.jobInfo { margin-top: 10px; }
+.jobFile { font-size: 11px; font-weight: 600; color: var(--text2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jobMeta { font-size: 10px; color: var(--text3); font-family: var(--font-mono); margin-top: 2px; }
+
+@media (max-width: 900px) {
+  .sidebar { display: none; }
+}

@@ -1,0 +1,6 @@
+.wrap { width: 100%; }
+.labelRow { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.label { font-size: 11px; color: var(--text2); font-weight: 600; }
+.pct { font-size: 11px; color: var(--text3); font-family: var(--font-mono); }
+.track { background: var(--border2); border-radius: 100px; overflow: hidden; }
+.fill { border-radius: 100px; transition: width 0.8s cubic-bezier(.4,0,.2,1); }
